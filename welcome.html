@@ -26,12 +26,15 @@
   .err{color:var(--red)}
   .home{display:inline-flex;align-items:center;gap:.45em;margin-bottom:26px;font-family:var(--display);font-weight:400;font-stretch:100%;text-transform:uppercase;letter-spacing:.18em;font-size:16px;line-height:1;color:var(--text);text-decoration:none}
   .home svg{height:1.05em;width:auto;display:block}
+  /* the wordmark as Night Out has it (2026-12-06) */
+  .home{align-items:flex-start}
+  .home .wm small{display:block;font-family:var(--body);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--dim);margin-top:4px}
   [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="home" href="/" aria-label="Voicley home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span>Voicley</span></a>
+  <a class="home" href="/" aria-label="Voicley by Judah, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Voicley<small>by Judah&reg;</small><small>YOUR DATA YOUR WAY&trade;</small></span></a>
   <h1 id="title">Email confirmed</h1>
   <div class="card" id="ok">
     <p><b>Your Voicley account is ready.</b> Go back to Voicley and sign in (Settings, Account &amp; sync) with the email and password you chose.</p>

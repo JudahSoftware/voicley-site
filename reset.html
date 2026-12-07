@@ -23,20 +23,23 @@
   h1{font-family:var(--display);font-weight:800;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em;line-height:1.05;font-size:32px;margin-bottom:18px}
   p{color:var(--dim);margin-bottom:14px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:22px 22px}
-  label{display:block;font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--text);margin:6px 0 6px}
+  label{display:block;font-family:var(--mono);font-size:15px;letter-spacing:.04em;color:var(--text);margin:6px 0 6px}
   input{width:100%;font:17px var(--body);padding:11px 12px;border:1px solid var(--edge);border-radius:2px;background:#fff;color:var(--text)}
-  button{margin-top:16px;width:100%;font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.04em;padding:12px;border:1.5px solid var(--text);border-radius:2px;background:var(--text);color:#fff;cursor:pointer}
+  button{margin-top:16px;width:100%;font-family:var(--mono);font-weight:600;font-size:15px;letter-spacing:.04em;padding:12px;border:1.5px solid var(--text);border-radius:2px;background:var(--text);color:#fff;cursor:pointer}
   button:disabled{opacity:.5;cursor:default}
   .msg{margin-top:14px;font-size:15px}
   .err{color:var(--red)}
   .home{display:inline-flex;align-items:center;gap:.45em;margin-bottom:26px;font-family:var(--display);font-weight:400;font-stretch:100%;text-transform:uppercase;letter-spacing:.18em;font-size:16px;line-height:1;color:var(--text);text-decoration:none}
   .home svg{height:1.05em;width:auto;display:block}
+  /* the wordmark as Night Out has it (2026-12-06) */
+  .home{align-items:flex-start}
+  .home .wm small{display:block;font-family:var(--body);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--dim);margin-top:4px}
   [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="home" href="/" aria-label="Voicley home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span>Voicley</span></a>
+  <a class="home" href="/" aria-label="Voicley by Judah, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Voicley<small>by Judah&reg;</small><small>YOUR DATA YOUR WAY&trade;</small></span></a>
   <h1>Reset your password</h1>
 
   <!-- Step 1: ask for the email. The link it sends comes back to this page. -->
