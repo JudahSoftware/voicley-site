@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voicley — One thought. One dictation.</title>
-<meta name="description" content="Unleash your mind, one thought at a time. Voicley is dictation that keeps every thought separate: say “new dictation” between ideas and each one becomes its own dictation, cleaned up and titled for you.">
-<meta property="og:title" content="Voicley — One thought. One dictation.">
-<meta property="og:description" content="Unleash your mind, one thought at a time. Recorders give you one long file; Voicley gives every thought its own dictation, cleaned up and titled for you. Try it on the page.">
+<title>Judah® Voicley — Every thought its own note.</title>
+<meta name="description" content="Every thought its own note. Say “new dictation” and the next one starts. Other dictation apps give you one long note; Judah® Voicley gives every thought its own note, cleaned up and titled for you.">
+<meta property="og:title" content="Judah® Voicley — Every thought its own note.">
+<meta property="og:description" content="Every thought its own note. Other apps give you one long note; Judah® Voicley gives every thought its own, cleaned up and titled for you. Try it on the page.">
 <link rel="stylesheet" href="demo/voice-demo.css">
 <script src="demo/voice-demo.js" defer></script>
 <link rel="icon" type="image/png" href="favicon.png">
@@ -39,8 +39,12 @@
   .nav-in{display:flex;align-items:center;justify-content:space-between;min-height:62px;padding-top:10px;padding-bottom:10px}
   .logo{font-family:var(--display);font-weight:400;font-stretch:100%;text-transform:uppercase;letter-spacing:.18em;font-size:19px;line-height:1;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.45em}
   .logo svg{height:1.05em;width:auto;display:block;flex:none}
-  /* the wordmark as Night Out has it: the name, then "by Judah®" and Judah's line, 15px, bold, quiet (2026-12-06) */
+  /* the wordmark as Night Out has it: the name, then Judah's line, 15px, bold, quiet (2026-12-06).
+     The name is "Judah® Voicley", as in both stores and on the Play banner (Roger, 2026-12-16:
+     "the principles of the messaging on the app store should be reflected on the website");
+     it said VOICLEY with "by Judah®" under it until then. */
   .logo{align-items:flex-start}
+  .wm .r{font-size:15px;letter-spacing:0;vertical-align:.45em;line-height:0;margin:0 .35em 0 .05em}
   .logo .wm small{display:block;font-family:var(--body);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--dim);margin-top:4px}
   .nav-links{display:flex;gap:18px;align-items:center}
   .nav-links a{text-decoration:none;font-weight:600;font-size:15px}
@@ -150,6 +154,8 @@
   @media(max-width:480px){
     .band{padding:36px 24px}
     .nav-links .ghost{display:none}
+    .logo{letter-spacing:.1em;font-size:17px}
+    .nav-links .btn{white-space:nowrap}
     .crow{grid-template-columns:1fr}
     .crow .them{border-right:0;border-bottom:1px solid var(--line);background:var(--fill)}
     .crow.hd .them{display:none}
@@ -159,7 +165,7 @@
 <body>
 
 <nav><div class="wrap nav-in">
-  <a class="logo" href="#" aria-label="Voicley by Judah, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Voicley<small>by Judah&reg;</small><small>YOUR DATA YOUR WAY&trade;</small></span></a>
+  <a class="logo" href="#" aria-label="Judah Voicley, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Judah<span class="r">&reg;</span>Voicley<small>YOUR DATA YOUR WAY&trade;</small></span></a>
   <span class="nav-links">
     <a class="btn ghost" href="app/">Sign in</a>
     <a class="btn" href="#download">Get Voicley</a>
@@ -169,12 +175,12 @@
 <header>
 <div class="wrap vfullhead">
   <div class="eyebrow label">Unleash your mind, one thought at a time</div>
-  <h1>One thought. <em>One dictation.</em></h1>
+  <h1>Every thought <em>its own note.</em></h1>
 </div>
 <div class="wrap hero">
   <div>
-    <p class="sub"><b>Capture the free flow of your ideas, one after another.</b> There are plenty of dictation and recording apps, and every one of them does the same thing: one session, one long file. None of them keeps each thought separate. Voicley does. It’s dictation for the ideas you’d lose by lunchtime. Say them out loud the moment they arrive, with “new dictation” between them, and each one becomes its own dictation, cleaned up and titled for you. One of them might be worth a million dollars. Voicley costs less than lunch.</p>
-    <p class="sub simple"><b>One box to talk into, and everything you’ve said underneath it.</b> That’s the whole screen. Nothing to set up, nothing to learn.</p>
+    <p class="sub"><b>Capture the free flow of your ideas, one after another.</b> There are plenty of dictation and recording apps, and every one of them does the same thing: one session, one long file. None of them makes a new note for each thought. Voicley does. It’s dictation for the ideas you’d lose by lunchtime. Say them out loud the moment they arrive, one after another, and each one becomes its own note, cleaned up and titled for you. One of them might be worth a million dollars. Voicley costs less than lunch.</p>
+    <p class="sub simple"><b>Say “new dictation” and the next one starts.</b> One box to talk into, and every note you’ve said underneath it. Nothing to set up, nothing to learn.</p>
     <div class="cta-row">
       <a class="btn big" href="#download">Download for Windows</a>
       <a class="btn big ghost" href="app/">Open in your browser</a>
@@ -197,7 +203,7 @@
   <p class="lead">Voicley gives you your ideas, each one its own note with its own title, ready to find again. That difference is the whole product.</p>
   <div class="contrast">
     <div class="crow hd"><div class="them">Dictation &amp; note apps</div><div class="us">Voicley</div></div>
-    <div class="crow"><div class="them">Your voice becomes one long block of text</div><div class="us">Your voice becomes <b>separate, movable thoughts</b></div></div>
+    <div class="crow"><div class="them">One long note</div><div class="us">A <b>note for every thought</b></div></div>
     <div class="crow"><div class="them">You dictate a note, then stop</div><div class="us">You capture <b>idea after idea</b>, hands-free, without stopping</div></div>
     <div class="crow"><div class="them">One recording, named by the date</div><div class="us">Every note <b>titled for you</b> as you speak</div></div>
     <div class="crow"><div class="them">You read the transcript once, never again</div><div class="us">You <b>listen back</b> on your terms, and talk back while it reads</div></div>
@@ -222,12 +228,12 @@
       <p>The buttons are backup. From the first word to the last, Voicley is built to be used hands-free, on the drive in, with the phone in your pocket.</p>
     </div>
     <div class="say">
-      <b>“New dictation.”</b> · the next thought gets its own card<br>
-      <b>“Scratch that.”</b> · the last sentence goes<br>
-      <b>“Favorite this.”</b> · a star, synced everywhere<br>
-      <b>“Play my list.”</b> · your listening list, read out loud<br>
-      <b>“Dark mode.”</b> · the look changes<br>
-      <b>“Stop dictation.”</b> · and it stops, everywhere
+      <b>“New dictation.”</b> · the next thought gets its own note<br>
+      <b>“Move to Favorites.”</b> · a star, synced everywhere<br>
+      <b>“Pause.”</b> · the note stays open, the mic just listens<br>
+      <b>“Resume dictation.”</b> · back to the same note<br>
+      <b>“New paragraph.”</b> · a blank line, hands-free<br>
+      <b>“Dark mode.”</b> · the look changes
     </div>
   </div>
 </div></section>
@@ -238,7 +244,7 @@
   <div class="story">
     <div class="sline"><div class="when">Tue · 8:10 AM</div><div class="what"><b>Driving in.</b> Ideas start coming: a product angle, a worry, a plan for the quarter. You just talk. “New dictation.” Talk. “New dictation.” Talk. Each becomes its own card. Nothing gets lost.</div></div>
     <div class="sline"><div class="when">Tue · 9:00 AM</div><div class="what"><b>At your desk.</b> The Inbox says three of them already have a place. One tap and they are in <b>Q3 Strategy</b>; “ask legal about the EU data question” went to <b>Follow-ups</b> on its own. Undo is right there if it guessed wrong.</div></div>
-    <div class="sline"><div class="when">Wed · 8:05 AM</div><div class="what"><b>Same drive.</b> “Play my list.” <b>Q3 Strategy</b> reads your whole plan back. Halfway through, a better idea lands and you just start talking. The reader stops, keeps it, and picks back up where it left off. Three new ideas before you reach the office.</div></div>
+    <div class="sline"><div class="when">Wed · 8:05 AM</div><div class="what"><b>Same drive.</b> One tap on play, and <b>Q3 Strategy</b> reads your whole plan back. Halfway through, a better idea lands and you just start talking. The reader stops, keeps it, and picks back up where it left off. Three new ideas before you reach the office.</div></div>
   </div>
 </div></section>
 
@@ -291,7 +297,7 @@
 </div></section>
 
 <footer><div class="wrap">
-  <span class="maker">Voicley · by Judah&reg; · <span class="nw">© 2026 Judah Software</span><span class="slogan-foot">YOUR DATA YOUR WAY&trade;</span></span>
+  <span class="maker">Judah&reg; Voicley · <span class="nw">© 2026 Judah Software</span><span class="slogan-foot">YOUR DATA YOUR WAY&trade;</span></span>
   <span><a href="privacy.html">Privacy</a> · <a href="mailto:hifromroger@gmail.com">Contact</a></span>
 </div></footer>
 
