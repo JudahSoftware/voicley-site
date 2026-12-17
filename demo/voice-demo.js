@@ -32,7 +32,7 @@
       box.setAttribute('aria-live', 'polite');
     } else {
       box = el('textarea', 'vbox');
-      box.placeholder = 'Type an idea. Press Enter and it becomes its own dictation.';
+      box.placeholder = 'Type an idea. Press Enter and it becomes its own note.';
       box.rows = 3;
     }
     root.append(box);
@@ -44,7 +44,7 @@
     row.append(nb);
     root.append(row);
 
-    const count = el('div', 'vcount', 'No dictations yet');
+    const count = el('div', 'vcount', 'No notes yet');
     const list = el('div', 'vlist');
     root.append(count, list);
     root.append(el('div', 'vfine', SR
@@ -70,7 +70,7 @@
       const card = el('div', 'vcard');
       card.append(el('div', 'vt', esc(title)), el('div', 'vb', esc(cap(text))));
       list.prepend(card);
-      count.textContent = notes === 1 ? '1 dictation, its own place' : notes + ' dictations, each its own place';
+      count.textContent = notes === 1 ? '1 note, its own place' : notes + ' notes, each its own place';
       if (SR) { current = ''; render(); } else { box.value = ''; }
     }
     // Every spoken "new note" closes the note so far and starts the next one.
