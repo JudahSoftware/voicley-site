@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /_trial/
+Sitemap: https://www.voicley.com/sitemap.xml
