@@ -23,8 +23,11 @@
   h1{font-size:38px;margin-bottom:8px}
   .date{font-family:var(--mono);font-size:15px;letter-spacing:.04em;color:var(--dim);margin-bottom:34px}
   h2{font-size:22px;margin:36px 0 10px}
+  h3{font-family:var(--body);font-size:17px;font-weight:600;color:var(--text);margin:18px 0 4px}
   p,li{color:var(--dim)}
+  p+p{margin-top:10px}
   ul{padding-left:22px;margin:10px 0}
+  li+li{margin-top:6px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:22px 26px;margin-top:10px}
   .home{display:inline-flex;align-items:center;gap:.45em;margin-bottom:26px;font-family:var(--display);font-weight:400;font-stretch:100%;text-transform:uppercase;letter-spacing:.18em;font-size:16px;line-height:1;color:var(--text);text-decoration:none}
   .home svg{height:1.05em;width:auto;display:block}
@@ -32,76 +35,171 @@
   .home{align-items:flex-start}
   .home .wm .r{font-size:15px;letter-spacing:0;vertical-align:.45em;line-height:0;margin:0 .35em 0 .05em}
   .home .wm small{display:block;font-family:var(--body);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--dim);margin-top:4px}
+  .foot{margin-top:34px;font-size:15px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <a class="home" href="/" aria-label="Judah Voicley, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Judah<span class="r">&reg;</span>Voicley<small>YOUR DATA YOUR WAY&trade;</small></span></a>
   <h1>Privacy Policy</h1>
-  <div class="date">Effective July 22, 2026 · Applies to the Voicley apps for Android, Windows, and web</div>
+  <div class="date">Effective December 17, 2026 · Applies to the Voicley apps for Android, iPhone, iPad, Mac, Windows and the web</div>
 
   <div class="card">
-    <p><b>The short version:</b> your recordings and notes are yours. We store
-    them so they sync between your devices, we send audio and text to
-    transcription services to turn your voice into text, and that's it — no
-    ads, no analytics trackers, no selling data.</p>
+    <p><b>The short version:</b> your recordings and notes are yours. We keep
+    them so they sync between your devices. We send your audio and text to a
+    few services that turn speech into text and run the AI features, only so
+    they can do that work for you. No ads, no ad trackers, no selling your
+    data.</p>
   </div>
 
   <h2>What Voicley collects</h2>
   <ul>
-    <li><b>Account:</b> the email address you sign in with, and an account id.</li>
-    <li><b>Your content:</b> voice recordings, their transcripts, and how you
-    organize them (notes, folders, comments). This is content you
-    create on purpose — Voicley's whole job is keeping it safe.</li>
+    <li><b>Your account:</b> the email address you sign in with, and an
+    account id.</li>
+    <li><b>Your content:</b> your voice recordings, their transcripts, and
+    how you organize them: notes, titles, folders, favorites, comments and
+    the names you give to speakers.</li>
+    <li><b>Device details:</b> a random id for each install and your device's
+    name (for example "Pixel 8"), saved with your recordings so your devices
+    can tell their copies apart.</li>
   </ul>
+  <p>Some features collect more, and only after you turn them on. Each one
+  is off until you do:</p>
+  <ul>
+    <li><b>Where you are</b> ("Note where I am while recording"): while a
+    recording runs, the app notes your location about every three minutes
+    and turns it into a street address with your phone's own map service.
+    The address and the coordinates are kept with that recording and synced
+    to your account.</li>
+    <li><b>When you walk</b> ("Notice when I walk to a new place"): your
+    phone's step counter tells the app you walked, so it can mark a new place
+    in a recording. The times of those walks are synced with the
+    recording.</li>
+    <li><b>Your call recordings</b> ("Add my call recordings"): the app
+    imports the call recordings your phone already saves, with both sides of
+    the call, transcribes them and keeps them in your library like any other
+    recording.</li>
+    <li><b>Voices</b>: when you name a speaker, whether that is you or
+    someone else, the app keeps a voiceprint for that name. A voiceprint is
+    a set of numbers made on your phone from short clips of that voice, so
+    Voicley can put the right name on who is talking. Voiceprints are saved
+    to your account so all your devices agree. Only name other people who
+    are fine with it.</li>
+  </ul>
+
+  <h2>The microphone</h2>
+  <ul>
+    <li>While you dictate, the microphone is on and your words are sent to
+    be transcribed as you speak.</li>
+    <li>When the Mic is on and you are not dictating, Voicley listens for
+    voice commands. The phone first listens for a command word itself. When
+    it hears one, it sends a short stretch of audio around the word to
+    Deepgram so the command can be understood.</li>
+    <li>At some moments the microphone is sent to Deepgram the whole time
+    the Mic is on: while Voicley is reading to you and for a short while
+    after, so you can talk over it, and if you turn the phone's own check
+    off in Settings.</li>
+    <li>Turning the Mic off stops all listening. Your phone shows its
+    microphone indicator, and Voicley shows its notification, whenever the
+    microphone is in use.</li>
+  </ul>
+
+  <h2>Contacts and calls</h2>
+  <p>Only when you ask Voicley by voice to call someone or to get directions
+  to them: the app looks the name up in your phone's contacts and hands the
+  number to your phone app, or the address to your maps app. Your contacts
+  are read on the phone and are not saved by Voicley or sent to us. If you
+  picked an online reading voice, the words it says out loud, such as
+  "Calling Sam", go to Deepgram to be turned into speech.</p>
 
   <h2>Where it lives</h2>
   <ul>
-    <li>On your devices, and in Voicley's cloud database and storage
-    (hosted on Supabase) so your library syncs across your devices.
-    Data is encrypted in transit.</li>
+    <li>On your devices. When you sign in, also in Voicley's cloud database
+    and file storage (hosted on Supabase), kept in step across your devices
+    by PowerSync. Only you can see your library.</li>
+    <li>Everything sent between the app and these services is encrypted in
+    transit.</li>
   </ul>
 
   <h2>Processing partners</h2>
-  <p>To turn speech into text, Voicley sends audio (and short text excerpts)
-  to transcription providers, solely to process it for you:</p>
+  <p>These companies receive your audio or text only to do this work for
+  you:</p>
   <ul>
-    <li><b>Deepgram</b> — live, as-you-speak transcription.</li>
-    <li><b>OpenAI</b> — recorded-audio transcription (Whisper) and short
-    AI-generated titles/topics for your items.</li>
-    <li><b>Microsoft OneNote</b> — only if you connect your own Microsoft
-    account; your dictation is then written into your own notebook.</li>
+    <li><b>Deepgram</b>: live transcription while you dictate or give voice
+    commands, telling speakers apart, and the online reading voices.</li>
+    <li><b>OpenAI</b>: transcription of recorded audio, and AI features that
+    read the text of your notes, such as titles, Re-Written, Clean up and
+    Auto Sort.</li>
+    <li><b>Anthropic</b> and <b>OpenRouter</b>: the same kind of AI features,
+    when the app sends that work to them.</li>
+    <li><b>AssemblyAI</b>: counting how many people talk in a meeting
+    recording.</li>
+    <li><b>Supabase</b> and <b>PowerSync</b>: your account, cloud copy and
+    sync (above).</li>
   </ul>
-  <p>These providers process data to deliver the feature — Voicley does not
-  share your content with anyone for advertising.</p>
+  <p>Only if you choose to connect them:</p>
+  <ul>
+    <li><b>Your own Microsoft OneNote or Google account</b>: your notes are
+    written into your own notebook or documents.</li>
+    <li><b>Your own key</b> for one of the services above: requests go
+    straight to that service under your own account.</li>
+    <li><b>An Ollama server on your own network</b>: your text goes to that
+    computer and stays on your network.</li>
+  </ul>
+  <p>When you share a note with "Send via", the words or audio go where
+  you send them.</p>
 
   <h2>What Voicley does NOT do</h2>
   <ul>
-    <li>No advertising SDKs, no third-party analytics trackers.</li>
+    <li>No ads, no advertising id, no ad trackers, no analytics
+    trackers.</li>
     <li>No selling or renting your data. Ever.</li>
+    <li>No sharing your content with anyone for advertising.</li>
   </ul>
 
-  <h2>Deleting your data</h2>
+  <h2 id="delete">Deleting your data</h2>
   <ul>
-    <li>Delete any item in the app (Trash, then purge — or Empty Trash).</li>
-    <li>For full account deletion, email us and we'll remove your account
-    and stored content.</li>
+    <li><b>One item:</b> delete it in the app. It goes to the Trash; empty
+    the Trash to remove it everywhere.</li>
+    <li><b>Your whole account:</b> in the app, open Settings, then Account
+    &amp; sync, then Delete account, and type DELETE to confirm. That
+    removes your account and everything stored with it in the cloud:
+    recordings, notes, voiceprints, places and settings. Copies on the
+    device you delete it from stay until you delete them or uninstall the
+    app. Other devices still signed in to the account remove their synced
+    copies the next time they sync.</li>
+    <li>Short-term backups kept by our hosting provider are gone within 30
+    days.</li>
+    <li>You can also email us at the address below and we will delete your
+    account for you.</li>
   </ul>
 
   <h2>Permissions the app asks for</h2>
   <ul>
-    <li><b>Microphone</b> (and a foreground-service notification on Android)
-    — recording is the product; the mic is only live while a red recording
-    indicator is showing.</li>
-    <li><b>Notifications</b> — recording status and playback controls.</li>
+    <li><b>Microphone</b>, with a notification on Android: recording and
+    voice commands (see "The microphone" above).</li>
+    <li><b>Notifications</b>: recording status and playback controls.</li>
+    <li><b>Location</b>, only while the app is in use and only if you turn
+    on "Note where I am while recording".</li>
+    <li><b>Physical activity</b> (step counting), only if you turn on
+    "Notice when I walk to a new place".</li>
+    <li><b>Contacts</b> and <b>Phone</b>, only the first time you ask Voicley
+    to call someone or get directions to them.</li>
+    <li><b>Music and audio files</b>, only if you turn on "Add my call
+    recordings".</li>
+    <li><b>Wi-Fi details</b>, only to find an Ollama server on your own
+    network when you set one up.</li>
   </ul>
+
+  <h2>Children</h2>
+  <p>Voicley is meant for adults (18 and over) and is not directed to
+  children.</p>
 
   <h2>Contact</h2>
   <p>Questions or deletion requests: <a href="mailto:hifromroger@gmail.com">hifromroger@gmail.com</a></p>
 
-  <p style="margin-top:34px;font-size:15px">We'll update this page if the
-  practices change; the effective date above always reflects the current
-  version.</p>
+  <p class="foot">We'll update this page if the practices change; the
+  effective date above always reflects the current version.</p>
 </div>
 </body>
 </html>
