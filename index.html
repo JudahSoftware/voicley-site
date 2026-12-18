@@ -52,11 +52,15 @@
   <div>
     <p class="sub"><b>Capture the free flow of your ideas, one after another.</b> There are plenty of dictation and recording apps, and every one of them does the same thing: one session, one long file. None of them makes a new note for each thought. Voicley does. It’s dictation for the ideas you’d lose by lunchtime. Say them out loud the moment they arrive, one after another, and each one becomes its own note, cleaned up and titled for you. One of them might be worth a million dollars. Voicley costs less than lunch.</p>
     <p class="sub simple"><b>Say “new dictation” and the next one starts.</b> One box to talk into, and every note you’ve said underneath it. Nothing to set up, nothing to learn.</p>
+    <div class="stores">
+      <a href="https://apps.apple.com/us/app/id6792584173"><img src="img/badge-app-store.svg" width="144" height="48" alt="Download on the App Store"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.dictate.dictate"><img src="img/badge-google-play.png" width="161" height="48" alt="Get it on Google Play"></a>
+    </div>
     <div class="cta-row">
       <a class="btn big win" href="#download">Download for Windows</a>
       <a class="btn big ghost" href="app/">Open in your browser</a>
     </div>
-    <p class="fine">Free in early access · Windows · Android by invite · voicley.com/app</p>
+    <p class="fine">Android · iPhone and iPad · Windows · voicley.com/app<br>Free for 7 days. Then $9.99 a month. Cancel any time.</p>
   </div>
   <div id="vdemo" aria-label="Try Voicley: a live dictation demo"></div>
   <div class="shots" id="app-pictures" role="group" aria-label="Pictures of the app">
@@ -91,19 +95,24 @@
   <div class="dl">
     <div>
       <h2>Get Voicley</h2>
-      <p class="lead">Windows today. Android by invite. Your ideas, starting now.</p>
+      <p class="lead">Your phone, your PC, your browser. Your ideas, starting now.</p>
       <small>Windows 10/11 · ~32 MB · installs per-user, no admin needed. Make an account in Voicley to start your 7-day free trial. No card needed.</small>
     </div>
-    <div class="cta-row">
-      <a class="btn big win" href="VoicleySetup.exe" download>Download for Windows</a>
-      <a class="btn big ghost" href="app/">Open in your browser</a>
-      <a class="btn big ghost" href="#signup">Android: join the list</a>
+    <div class="get">
+      <div class="stores">
+        <a href="https://apps.apple.com/us/app/id6792584173"><img src="img/badge-app-store.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.dictate.dictate"><img src="img/badge-google-play.png" width="161" height="48" alt="Get it on Google Play"></a>
+      </div>
+      <div class="cta-row">
+        <a class="btn big win" href="VoicleySetup.exe" download>Download for Windows</a>
+        <div class="web"><a class="btn big ghost" href="app/">Open in your browser</a><small>Sign in with the account you made in the app.</small></div>
+      </div>
     </div>
   </div>
 
   <div id="signup" class="signup-wrap">
-    <h3>Early access list</h3>
-    <p>Android builds, new features first, and launch news. No spam. It’s just us.</p>
+    <h3>Voicley news</h3>
+    <p>Updates and tips, now and then. No spam. It’s just us.</p>
     <form class="signup" onsubmit="return joinList(event)">
       <input id="em" type="email" required placeholder="you@example.com" aria-label="Email address">
       <button class="btn" type="submit" id="joinbtn">Join</button>
@@ -125,8 +134,8 @@
 var SB_URL = 'https://bhjakjyoezusqzzzanvu.supabase.co';
 var SB_KEY = 'sb_publishable_d6o4aJWS72oO9iw9Lz-mvQ_EwE8HZlA';
 function mailFallback(em){
-  var body = encodeURIComponent('Please add me to the Voicley early-access list.\n\nEmail: ' + em + '\nInterested in: Android / Windows\n');
-  window.location.href = 'mailto:support@judahsoftware.com?subject=' + encodeURIComponent('Voicley early access') + '&body=' + body;
+  var body = encodeURIComponent('Please add me to the Voicley news list.\n\nEmail: ' + em + '\n');
+  window.location.href = 'mailto:support@judahsoftware.com?subject=' + encodeURIComponent('Voicley news') + '&body=' + body;
   var n = document.getElementById('oknote');
   n.textContent = 'Almost there: your email app just opened with the signup message. Hit send.';
   n.style.display = 'block';

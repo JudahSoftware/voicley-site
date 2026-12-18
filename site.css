@@ -55,6 +55,12 @@ h1 em,h2 em{font-style:normal;color:var(--dim)}
 .sub.simple{color:var(--ink);font-size:18px;margin:0 0 28px}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
 .fine{font-size:15px;color:var(--dim);margin-top:16px}
+/* THE STORE BADGES (launch day): the official Apple and Google badges, unchanged, side by side */
+.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.stores a{display:block;line-height:0}
+.stores img{display:block;height:48px;width:auto}
+.get .stores{margin-bottom:12px}
+.dl .web small{margin-top:8px}
 /* THE APP: the five store pictures in a row, right under the try-it box. On a computer
    they run across both columns of the top; on a phone they follow the box and slide sideways. */
 .shots{grid-column:1/-1;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 16px;margin:8px -24px 0;scrollbar-width:thin}
