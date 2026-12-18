@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#FFFFFF",
     "theme_color": "#FFFFFF",
-    "description": "Dictate your ideas, thoughts and aspirations as they come to you.",
+    "description": "Every thought its own note. Dictate in your browser, and each thought becomes its own note, cleaned up and titled for you.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
