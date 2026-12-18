@@ -18,7 +18,7 @@
 .vdemo .vcard{border:1px solid var(--line);border-radius:12px;margin-top:8px;overflow:hidden;animation:vin .35s ease}
 .vdemo .vcard .vt{background:var(--fill);padding:6px 12px;font-size:15px;font-weight:700}
 .vdemo .vcard .vb{padding:8px 12px;font-size:15px;color:var(--dim)}
-.vdemo .vfine{font-family:var(--mono);font-size:15px;color:var(--dim);margin-top:10px;letter-spacing:.01em;line-height:1.5}
+.vdemo .vfine{font-family:var(--body);font-size:15px;color:var(--dim);margin-top:10px;line-height:1.5}
 @keyframes vin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.vdemo .vcard{animation:none}}
 /* The headline runs the full width above the paragraph and the box. */
