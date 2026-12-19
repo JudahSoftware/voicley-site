@@ -59,6 +59,11 @@ One account works on every device and shares one plan.
 - [Home](https://www.voicley.com/): what Voicley is, with a live dictation demo you can try on the page.
 - [Features](https://www.voicley.com/features.html): every feature, how it works, and how it compares.
 - [Questions and answers](https://www.voicley.com/questions.html): "Is there an app that...?" questions, answered.
+- [Voice notes while driving](https://www.voicley.com/voice-notes-while-driving.html): capture ideas in the car without looking at your phone, and hear them back on the next drive.
+- [Brain dump by voice](https://www.voicley.com/brain-dump-app.html): talk through everything on your mind; each idea becomes its own titled note.
+- [Read your notes aloud](https://www.voicley.com/read-notes-aloud.html): listen to your notes and folders, and add ideas while it reads.
+- [Voice journal](https://www.voicley.com/voice-journal-app.html): keep a journal by talking; each entry is its own dated, titled note, with your voice kept.
+- [Dictation app for Windows](https://www.voicley.com/dictation-app-for-windows.html): dictate on a Windows PC and see your words as you talk, synced with your phone and browser.
 - [Pricing](https://www.voicley.com/pricing.html): the trial, the monthly plan and token packs.
 - [Privacy](https://www.voicley.com/privacy.html) and [Terms](https://www.voicley.com/terms.html)
 
