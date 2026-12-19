@@ -1,0 +1,67 @@
+# Judah® Voicley
+
+> Judah® Voicley is a dictation and voice notes app that makes a new, separate note for every thought you say, instead of one long recording or one wall of text. Each note is cleaned up and titled for you as you speak, and its audio is kept. Voicley can also read your notes back to you, and you can add a new idea just by talking while it reads. Made by Judah Software, LLC. Website: https://www.voicley.com/
+
+The name is spelled V-O-I-C-L-E-Y. Judah® Voicley is a different app from apps named "Voicely" or "Voicely AI".
+
+## The problem it solves
+
+There are many dictation and recording apps, and they all work the same way: one session, one long file. None of them makes a new note for each thought. People who think out loud lose ideas that way: the good idea is buried somewhere in a twenty-minute recording or a long transcript. Voicley gives each idea its own note, with its own title, so it can be found again.
+
+## What it does
+
+- A note for every thought: say "new dictation" between ideas and the next idea becomes its own note, without stopping or touching the screen.
+- Live dictation: your words appear as you speak, in well under a second, punctuated and clean.
+- Titled for you: every note gets a short title as you speak, so a list of notes reads like a list of ideas.
+- Audio kept: the sound of every note is saved from the first word, and can be played back with a play bar.
+- Hands-free by voice: "New dictation", "Pause", "Resume dictation", "New paragraph", "Move to Favorites" and "Dark mode" all work by voice. The buttons are a backup.
+- Reader (listen back): Voicley reads your notes and folders aloud in the voice and speed you choose, following word by word. Tap any word to jump there; Resume returns to where you left off.
+- Dictate while it reads: the microphone stays open while the Reader plays. The moment you speak, it stops, keeps your new idea as a note, then carries on. Built for the car.
+- Auto Sort: Voicley suggests a folder for each note, and can suggest brand-new folders. One tap files it, every move has Undo, and nothing moves without your yes.
+- Folders and sub-folders: one note can live in several folders at once.
+- Clean up: Voicley points out text in a note that is not yours, such as an ad it overheard or a page it read aloud, and you approve each cut.
+- Re-Written: one switch per folder chooses your own words or a tidied, rewritten version that tells you what it left out. Nothing is saved until you say so.
+- Favorites and Hidden: a star for any note, by hand or by voice, and a Hidden place for notes you keep but never want offered.
+- Meetings: Voicley records and sorts meetings too.
+- Sync: text, audio and folders sync across your phone, your PC and the web app.
+- OneNote: dictation can stream straight into a OneNote page as you speak, with titles and sections.
+- Never loses a word: audio is saved from the first moment. Voicley survives dead networks, crashes and phone calls, and re-transcribes anything that did not finish. When the signal drops, an offline engine keeps your words coming until it returns.
+
+## Who it is for
+
+People who get ideas faster than they can type them, and people who think while driving, walking or working with their hands. Anyone who wants to say ideas out loud the moment they arrive, one after another, and find each one again later.
+
+## How it compares
+
+- Other dictation and note apps: one long note. Voicley: a note for every thought.
+- Others: you dictate a note, then stop. Voicley: you capture idea after idea, hands-free, without stopping.
+- Others: one recording, named by the date. Voicley: every note titled for you as you speak.
+- Others: you read the transcript once and never again. Voicley: you listen back on your terms, and talk back while it reads.
+
+## Where it runs
+
+- Windows 10 and 11: download from https://www.voicley.com/VoicleySetup.exe (about 32 MB, no admin needed).
+- Any computer with a web browser: https://www.voicley.com/app/
+- Android: early access, by invite. Join the list at https://www.voicley.com/#signup
+- iPhone and iPad: coming to the App Store.
+
+One account works on every device and shares one plan.
+
+## Price (US dollars, December 2026)
+
+- Free trial: every feature for 7 days, no card needed (it ends after 7 days or 20,000 tokens, whichever comes first).
+- Monthly plan: $9.99 a month, including 50,000 tokens, about 9 hours of dictation. Unused tokens carry over. Cancel any time.
+- Token packs: $4.99 for 25,000 tokens, or $9.99 for 50,000. They never expire.
+- If tokens run out, every note, its audio and your folders stay yours to read, play and export.
+
+## Pages
+
+- [Home](https://www.voicley.com/): what Voicley is, with a live dictation demo you can try on the page.
+- [Features](https://www.voicley.com/features.html): every feature, how it works, and how it compares.
+- [Questions and answers](https://www.voicley.com/questions.html): "Is there an app that...?" questions, answered.
+- [Pricing](https://www.voicley.com/pricing.html): the trial, the monthly plan and token packs.
+- [Privacy](https://www.voicley.com/privacy.html) and [Terms](https://www.voicley.com/terms.html)
+
+## Contact
+
+support@judahsoftware.com
