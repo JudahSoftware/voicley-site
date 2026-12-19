@@ -60,6 +60,18 @@ h1 em,h2 em{font-style:normal;color:var(--dim)}
 .stores a{display:block;line-height:0}
 .stores img{display:block;height:48px;width:auto}
 .get .stores{margin-bottom:12px}
+/* THE WINDOWS BADGE (Roger, Sat 19 Dec 2026: "Isnt there a better logo for download for windows?"):
+   drawn to sit beside the Google Play badge at its size and in its style (black, grey edge,
+   rounded corners, a small line over a big one). A PC with a down arrow, never Microsoft's
+   Windows logo or its Store badge: those are Microsoft's to license, and the Store badge is
+   only for apps in the Microsoft Store. */
+.winbadge{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 15px 0 10px;background:#000;color:#fff;border:1px solid #A6A6A6;border-radius:7px;text-decoration:none;line-height:1;font-family:var(--body)}
+.stores a.winbadge{display:inline-flex;line-height:1}
+.winbadge:hover{background:#1C1C1E;color:#fff}
+.winbadge svg{width:28px;height:28px;flex:none;display:block}
+.winbadge span{display:flex;flex-direction:column;gap:1px}
+.winbadge small{font-size:15px;font-weight:400;line-height:16px;letter-spacing:.01em}
+.winbadge b{font-size:21px;font-weight:600;line-height:23px;letter-spacing:-.01em}
 .dl .web small{margin-top:8px}
 /* THE APP: the five store pictures in a row, right under the try-it box. On a computer
    they run across both columns of the top; on a phone they follow the box and slide sideways. */
