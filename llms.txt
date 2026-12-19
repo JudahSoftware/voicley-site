@@ -1,6 +1,6 @@
 # Judah® Voicley
 
-> Judah® Voicley is a dictation and voice notes app that makes a new, separate note for every thought you say, instead of one long recording or one wall of text. Each note is cleaned up and titled for you as you speak, and its audio is kept. Voicley can also read your notes back to you, and you can add a new idea just by talking while it reads. Made by Judah Software, LLC. Website: https://www.voicley.com/
+> Judah® Voicley is a dictation and voice notes app that makes a new, separate note for every thought you say, instead of one long recording or one wall of text. Each note is cleaned up and titled for you as you speak, and its audio is kept. Voicley can also read your notes back to you, and with Dictate pressed first, you can add a new idea just by talking while it reads. Made by Judah Software, LLC. Website: https://www.voicley.com/
 
 The name is spelled V-O-I-C-L-E-Y. Judah® Voicley is a different app from apps named "Voicely" or "Voicely AI".
 
@@ -16,7 +16,7 @@ There are many dictation and recording apps, and they all work the same way: one
 - Audio kept: the sound of every note is saved from the first word, and can be played back with a play bar.
 - Hands-free by voice: "New dictation", "Pause", "Resume dictation", "New paragraph", "Move to Favorites" and "Dark mode" all work by voice. The buttons are a backup.
 - Reader (listen back): Voicley reads your notes and folders aloud in the voice and speed you choose, following word by word. Tap any word to jump there; Resume returns to where you left off.
-- Dictate while it reads: the microphone stays open while the Reader plays. The moment you speak, it stops, keeps your new idea as a note, then carries on. Built for the car.
+- Dictate while it reads: with Dictate pressed first, the microphone stays open while the Reader plays. The moment you speak, it stops, keeps your new idea as a note, then carries on. Built for the car.
 - Auto Sort: Voicley suggests a folder for each note, and can suggest brand-new folders. One tap files it, every move has Undo, and nothing moves without your yes.
 - Folders and sub-folders: one note can live in several folders at once.
 - Clean up: Voicley points out text in a note that is not yours, such as an ad it overheard or a page it read aloud, and you approve each cut.
