@@ -42,7 +42,7 @@ People who get ideas faster than they can type them, and people who think while 
 
 - Windows 10 and 11: download from https://www.voicley.com/VoicleySetup.exe (about 32 MB, no admin needed).
 - Any computer with a web browser: https://www.voicley.com/app/
-- Android: early access, by invite. Join the list at https://www.voicley.com/#signup
+- Android phones: on Google Play, https://play.google.com/store/apps/details?id=com.dictate.dictate
 - iPhone and iPad: coming to the App Store.
 
 One account works on every device and shares one plan.
