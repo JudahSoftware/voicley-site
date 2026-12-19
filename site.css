@@ -56,10 +56,16 @@ h1 em,h2 em{font-style:normal;color:var(--dim)}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
 .fine{font-size:15px;color:var(--dim);margin-top:16px}
 /* THE STORE BADGES (launch day): the official Apple and Google badges, unchanged, side by side */
-.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start;margin:0 0 14px}
 .stores a{display:block;line-height:0}
 .stores img{display:block;height:48px;width:auto}
 .get .stores{margin-bottom:12px}
+/* THE APP STORE BADGE (Roger, Sat 19 Dec 2026: "add the ios button even though it doesn't go
+   anywhere yet"): Apple's own badge, unchanged, with "Coming soon" under it until the iPhone
+   app is public. store-links.js turns it into a link by itself the day Apple lists Voicley. */
+.stores .appstore.soon{display:flex;flex-direction:column;align-items:center;gap:3px;line-height:0;cursor:default}
+.stores .appstore img{height:48px;width:auto;display:block}
+.stores .appstore.soon small{display:block;font-size:15px;line-height:18px;color:var(--dim);margin:0;max-width:none}
 /* THE WINDOWS BADGE (Roger, Sat 19 Dec 2026: "Isnt there a better logo for download for windows?"):
    drawn to sit beside the Google Play badge at its size and in its style (black, grey edge,
    rounded corners, a small line over a big one). A PC with a down arrow, never Microsoft's
@@ -70,7 +76,7 @@ h1 em,h2 em{font-style:normal;color:var(--dim)}
 .winbadge:hover{background:#1C1C1E;color:#fff}
 .winbadge svg{width:28px;height:28px;flex:none;display:block}
 .winbadge span{display:flex;flex-direction:column;gap:1px}
-.winbadge small{font-size:15px;font-weight:400;line-height:16px;letter-spacing:.01em}
+a.winbadge small{display:block;font-size:15px;font-weight:400;line-height:16px;letter-spacing:.01em;color:#fff;margin:0;max-width:none}
 .winbadge b{font-size:21px;font-weight:600;line-height:23px;letter-spacing:-.01em}
 .dl .web small{margin-top:8px}
 /* THE APP: the five store pictures in a row, right under the try-it box. On a computer
