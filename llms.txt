@@ -24,7 +24,6 @@ There are many dictation and recording apps, and they all work the same way: one
 - Favorites and Hidden: a star for any note, by hand or by voice, and a Hidden place for notes you keep but never want offered.
 - Meetings: leave Voicley listening when a meeting starts. It spots the meeting in your recording and asks "Make it a meeting?" One tap files it in your Meetings folder, written out word for word, with who is speaking. Name a voice once in the "Who is this?" list and that name is used in the next meeting. Nothing moves without your tap.
 - Sync: text, audio and folders sync across your phone, your PC and the web app.
-- OneNote: dictation can stream straight into a OneNote page as you speak, with titles and sections.
 - Never loses a word: audio is saved from the first moment. Voicley survives dead networks, crashes and phone calls, and re-transcribes anything that did not finish. When the signal drops, an offline engine keeps your words coming until it returns.
 
 ## Who it is for
