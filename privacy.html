@@ -53,7 +53,7 @@
 <div class="wrap">
   <a class="home" href="/" aria-label="Judah Voicley, home"><svg viewBox="26 28 68 66" aria-hidden="true"><path d="M34 34 60 88 86 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg><span class="wm">Judah<span class="r">&reg;</span>Voicley<small>YOUR DATA YOUR WAY&trade;</small></span></a>
   <h1>Privacy Policy</h1>
-  <div class="date">Effective December 25, 2026 · Applies to the Voicley apps for Android, iPhone, iPad, Mac, Windows and the web</div>
+  <div class="date">Effective December 27, 2026 · Applies to the Voicley apps for Android, iPhone, iPad, Mac, Windows and the web</div>
 
   <div class="card">
     <p><b>The short version:</b> your recordings and notes are yours. We keep
@@ -108,12 +108,12 @@
   <h2>The microphone</h2>
   <ul>
     <li>While you dictate, the microphone is on and your words are sent to
-    Soniox or Deepgram to be transcribed as you speak.</li>
+    a speech-to-text company to be transcribed as you speak.</li>
     <li>When the Mic is on and you are not dictating, Voicley listens for
     voice commands. The phone first listens for a command word itself. When
     it hears one, it sends a short stretch of audio around the word to
-    Deepgram so the command can be understood.</li>
-    <li>At some moments the microphone is sent to Deepgram the whole time
+    a speech-to-text company so the command can be understood.</li>
+    <li>At some moments the microphone is sent to that company the whole time
     the Mic is on: while Voicley is reading to you and for a short while
     after, so you can talk over it, and if you turn the phone's own check
     off in Settings.</li>
@@ -128,43 +128,39 @@
   number to your phone app, or the address to your maps app. Your contacts
   are read on the phone and are not saved by Voicley or sent to us. If you
   picked an online reading voice, the words it says out loud, such as
-  "Calling Sam", go to Deepgram to be turned into speech.</p>
+  "Calling Sam", go to the company that makes that voice.</p>
 
   <h2>Where it lives</h2>
   <ul>
     <li>On your devices. When you sign in, also in Voicley's cloud database
-    and file storage (hosted on Supabase), kept in step across your devices
-    by PowerSync. Only you can see your library.</li>
+    and file storage, which a cloud hosting company runs for us, and a sync
+    company keeps them in step across your devices. Only you can see your
+    library.</li>
     <li>Everything sent between the app and these services is encrypted in
     transit.</li>
   </ul>
 
   <h2>Processing partners</h2>
-  <p>These companies receive your audio or text only to do this work for
-  you:</p>
+  <p>Outside companies do some of the work. They receive your audio or text
+  only to do this work for you:</p>
   <ul>
-    <li><b>Soniox</b>: live transcription while you dictate, and telling
-    speakers apart. Soniox does not keep your audio or your words, and does
-    not train its models on them. To count the time used, it gets your
-    account id, never your name or email.</li>
-    <li><b>Deepgram</b>: voice commands, live transcription when Soniox is
-    not used, telling speakers apart, and the online reading voices.</li>
-    <li><b>OpenAI</b>: transcription of recorded audio, and AI features that
-    read the text of your notes, such as titles, Re-Written, Clean up and
-    Auto Sort.</li>
-    <li><b>Anthropic</b> and <b>OpenRouter</b>: the same kind of AI features,
-    when the app sends that work to them.</li>
-    <li><b>AssemblyAI</b>: counting how many people talk in a meeting
-    recording.</li>
-    <li><b>Supabase</b> and <b>PowerSync</b>: your account, cloud copy and
+    <li><b>Speech-to-text companies</b>: live transcription while you
+    dictate, voice commands, transcription of recorded audio, and telling
+    speakers apart. They may get your account id to count the time used,
+    never your name or email.</li>
+    <li><b>AI companies</b>: the features that read the text of your notes,
+    such as titles, Re-Written, Clean up and Auto Sort.</li>
+    <li><b>Reading-voice companies</b>: the text that is read to you, when
+    you pick an online reading voice.</li>
+    <li><b>Cloud hosting and sync companies</b>: your account, cloud copy and
     sync (above).</li>
   </ul>
   <p>Only if you choose to connect them:</p>
   <ul>
     <li><b>Your own Google account</b>: your notes are
     written into your own documents.</li>
-    <li><b>Your own key</b> for one of the services above: requests go
-    straight to that service under your own account.</li>
+    <li><b>Your own key</b> for an AI company: requests go straight to that
+    company under your own account.</li>
     <li><b>An Ollama server on your own network</b>: your text goes to that
     computer and stays on your network.</li>
   </ul>
