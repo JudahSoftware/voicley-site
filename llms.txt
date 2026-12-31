@@ -49,8 +49,8 @@ One account works on every device and shares one plan.
 ## Price (US dollars, December 2026)
 
 - Free trial: every feature for 7 days, no card needed (it ends after 7 days or 20,000 tokens, whichever comes first).
-- Small monthly plan: $4.99 a month, including 20,000 tokens, about 16 hours of dictation in the apps or 3 and a half in a web browser. Unused tokens carry over. Cancel any time.
-- Monthly plan: $9.99 a month, including 50,000 tokens, about 40 hours of dictation in the apps or 9 in a web browser. Unused tokens carry over. Cancel any time.
+- Small monthly plan: $4.99 a month, including 20,000 tokens, about 16 hours of dictation. Unused tokens carry over. Cancel any time.
+- Monthly plan: $9.99 a month, including 50,000 tokens, about 40 hours of dictation. Unused tokens carry over. Cancel any time.
 - Token packs: $4.99 for 25,000 tokens, or $9.99 for 50,000. They never expire.
 - If tokens run out, every note, its audio and your folders stay yours to read, play and export.
 
