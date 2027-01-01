@@ -6,7 +6,7 @@ The name is spelled V-O-I-C-L-E-Y. Judah® Voicley is a different app from apps 
 
 ## The problem it solves
 
-There are many dictation and recording apps, and they all work the same way: one session, one long file. None of them makes a new note for each thought. People who think out loud lose ideas that way: the good idea is buried somewhere in a twenty-minute recording or a long transcript. Voicley gives each idea its own note, with its own title, so it can be found again.
+Most dictation and recording apps give you one long file, or let AI guess where one thought ends and the next begins. With Voicley, you say where. People who think out loud lose ideas in one long file: the good idea is buried somewhere in a twenty-minute recording or a long transcript. Voicley gives each idea its own note, with its own title, so it can be found again.
 
 ## What it does
 
