@@ -22,7 +22,7 @@ Most dictation and recording apps give you one long file, or let AI guess where 
 - Clean up: Voicley points out text in a note that is not yours, such as an ad it overheard or a page it read aloud, and you approve each cut.
 - Re-Written: one switch per folder chooses your own words or a tidied, rewritten version that tells you what it left out. Nothing is saved until you say so.
 - Favorites and Hidden: a star for any note, by hand or by voice, and a Hidden place for notes you keep but never want offered.
-- Meetings: leave Voicley listening when a meeting starts. It spots the meeting in your recording and asks "Make it a meeting?" One tap files it in your Meetings folder, written out word for word, with who is speaking. Name a voice once in the "Who is this?" list and that name is used in the next meeting. Nothing moves without your tap.
+- Meetings: leave Voicley listening when a meeting starts. When it hears a second person, it turns the dictation into a meeting by itself and tells you; for 10 seconds you can tap "Keep it a dictation". Each person's words show live, as they talk, under their name or as Speaker 1 and Speaker 2. Name a voice once and that name is used in the next meeting. The meeting goes into your Meetings folder, word for word.
 - Sync: text, audio and folders sync across your phone, your PC and the web app.
 - Never loses a word: audio is saved from the first moment. Voicley survives dead networks, crashes and phone calls, and re-transcribes anything that did not finish. When the signal drops, an offline engine keeps your words coming until it returns.
 
@@ -66,7 +66,7 @@ One account works on every device and shares one plan.
 - [Dictation app for Windows](https://www.voicley.com/dictation-app-for-windows.html): dictate on a Windows PC and see your words as you talk, synced with your phone and browser.
 - [Speech to text](https://www.voicley.com/speech-to-text-app.html): talk and your words appear in well under a second, punctuated and clean, each thought its own titled note.
 - [Voice recorder](https://www.voicley.com/voice-recorder-app.html): a voice recorder that writes out your words as you talk; every thought is its own recording and note, with your voice kept.
-- [Meeting recorder](https://www.voicley.com/meeting-recorder-app.html): meetings written out word for word, with who is speaking, filed in your Meetings folder apart from your own notes.
+- [Meeting recorder](https://www.voicley.com/meeting-recorder-app.html): each person's words live as they talk, with who is speaking, filed in your Meetings folder apart from your own notes.
 - [Pricing](https://www.voicley.com/pricing.html): the trial, the monthly plan and token packs.
 - [Privacy](https://www.voicley.com/privacy.html) and [Terms](https://www.voicley.com/terms.html)
 
